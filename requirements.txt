@@ -1,0 +1,5 @@
+pytest
+requests
+scikit-learn
+pandas
+sqlalchemy
